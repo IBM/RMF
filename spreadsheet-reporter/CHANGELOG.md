@@ -1,5 +1,15 @@
 # Change Log
 
+## 5.5.13 (2026-12-10)
+
+ - General maintenance
+ - New Java 21 Runtime
+ - BATCHAI column and range name changed to BATCHINIT
+ - AI-INFUSED shown in BATCHINIT column for AI-infused batch initiators,
+   otherways the value will be blank
+ - adding XSL transformation scripts for XML reports rendering on browsers without XSLT
+
+
 ## 5.5.12 (2026-07-20)
 
  - Fix performance degradation of report listing parser
